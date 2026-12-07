@@ -1,8 +1,6 @@
 namespace AppDevTest.Api.Exceptions;
 
-// Throw these from services; GlobalExceptionHandler turns them into HTTP responses.
 
-// 400 : the request data is wrong. Pass field to point at one input, e.g. "OccupationId"
 public class BadRequestException(string message, string? field = null) : Exception(message)
 {
     public string? Field { get; } = field;
