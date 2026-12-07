@@ -1,0 +1,6 @@
+# not sent to Docker: build output and editor files (bin/obj are made again inside the image)
+bin
+obj
+.vs
+*.user
+*.http

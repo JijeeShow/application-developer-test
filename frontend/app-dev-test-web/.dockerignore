@@ -1,0 +1,8 @@
+# not sent to Docker: installed / built inside the image, or not needed
+node_modules
+dist
+coverage
+.vscode
+.git
+*.log
+.env.development
