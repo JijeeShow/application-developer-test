@@ -3,3 +3,75 @@
   strategy: 'class';
 } */
 @plugin '@tailwindcss/typography';
+
+@theme {
+  --color-main: #9fd600;
+  --color-main-dark: color-mix(in srgb, #9fd600 90%, black);
+}
+body {
+  font-family: 'Nunito Variable', sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+:root {
+  --radius: 20px;
+  --primary: var(--color-main);
+  --primary-dark-2: var(--color-main-dark);
+}
+
+.el-button {
+  border-radius: var(--radius);
+  transition: all 0.15s ease;
+}
+
+.el-button--primary {
+  --el-button-text-color: #fff;
+  --el-button-bg-color: var(--color-main);
+  --el-button-hover-bg-color: var(--color-main-dark);
+  --el-button-active-bg-color: var(--color-main-dark);
+  border: 0;
+}
+
+.el-button:active {
+  transform: scale(0.96);
+}
+
+.raised {
+  box-shadow:
+    inset 0 1px 0 #fff,
+    0 1px 2px rgb(0 0 0 / 0.08),
+    0 8px 16px -6px rgb(0 0 0 / 0.15);
+}
+
+.el-radio.option-pill {
+  --el-color-primary: var(--option-color);
+  margin-right: 0;
+  border: 1px solid var(--color-gray-300);
+  background: #fff;
+}
+
+.el-radio.option-pill.is-checked {
+  border-color: var(--option-color);
+  background: color-mix(in srgb, var(--option-color) 10%, white);
+}
+
+.el-radio.option-pill .el-radio__input {
+  position: absolute;
+  opacity: 0;
+}
+
+.el-radio.option-pill .el-radio__label {
+  padding-left: 0;
+}
+
+.el-input__wrapper {
+  border-radius: var(--radius);
+}
+.el-select__wrapper {
+  border-radius: var(--radius);
+}
+
+.el-button + .el-button {
+  margin-left: 0;
+}
